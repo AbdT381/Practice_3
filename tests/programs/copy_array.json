@@ -1,0 +1,27 @@
+[
+  {"op": "load_const", "addr": 1, "value": 11},
+  {"op": "load_const", "addr": 2, "value": 22},
+  {"op": "load_const", "addr": 3, "value": 33},
+  
+  {"op": "load_const", "addr": 4, "value": 100},
+  {"op": "write_mem", "src": 1, "addr_reg": 4},
+  {"op": "load_const", "addr": 4, "value": 101},
+  {"op": "write_mem", "src": 2, "addr_reg": 4},
+  {"op": "load_const", "addr": 4, "value": 102},
+  {"op": "write_mem", "src": 3, "addr_reg": 4},
+
+  {"op": "load_const", "addr": 5, "value": 100},
+  {"op": "read_mem", "dst": 10, "src": 100},
+  {"op": "load_const", "addr": 6, "value": 200},
+  {"op": "write_mem", "src": 10, "addr_reg": 6},
+  
+  {"op": "load_const", "addr": 5, "value": 101},
+  {"op": "read_mem", "dst": 10, "src": 101},
+  {"op": "load_const", "addr": 6, "value": 201},
+  {"op": "write_mem", "src": 10, "addr_reg": 6},
+  
+  {"op": "load_const", "addr": 5, "value": 102},
+  {"op": "read_mem", "dst": 10, "src": 102},
+  {"op": "load_const", "addr": 6, "value": 202},
+  {"op": "write_mem", "src": 10, "addr_reg": 6}
+]

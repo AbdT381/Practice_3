@@ -12,7 +12,7 @@ from .isa import (
     OPERAND_MAP,
     validate,
 )
-from .assembler import parse_program, print_test_view
+
 
 __all__ = [
     "Instruction",

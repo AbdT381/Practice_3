@@ -73,6 +73,23 @@ def encode(instr: Instruction) -> bytes:
     return word.to_bytes(SIZES[instr.op], "little")
 
 
+DECODE_OPCODES = {v: k for k, v in OPCODES.items()}
+
+def decode(raw_bytes: bytes) -> Instruction:
+    """Декодирует байты обратно в Instruction."""
+    word = int.from_bytes(raw_bytes, "little")
+    opcode = word & 0xFF  # Поле A (младшие 8 бит)
+    
+    if opcode not in DECODE_OPCODES:
+        raise ValueError(f"Неизвестный код операции: {opcode}")
+        
+    op = DECODE_OPCODES[opcode]
+    fields = {}
+    
+    for fname, (shift, mask) in FIELDS[op].items():
+        fields[fname] = (word >> shift) & mask
+        
+    return Instruction(op=op, fields=fields)
 def encode_program(program: List[Instruction]) -> bytes:
     """Кодирует всю программу в единый поток байтов."""
     return b"".join(encode(i) for i in program)

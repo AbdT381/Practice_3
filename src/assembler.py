@@ -9,7 +9,7 @@ import sys
 from typing import List
 
 from .isa import (
-    Instruction, OPCODES, OPERAND_MAP, validate
+    Instruction, OPCODES, OPERAND_MAP, validate, FIELDS, SIZES
 )
 
 
@@ -74,12 +74,20 @@ def main(argv=None) -> int:
     )
     args = parser.parse_args(argv)
 
+
     with open(args.source, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-        binary = encode_program(program)
+
+    program = parse_program(data) 
+
+
+    binary = encode_program(program)
+
+
     with open(args.output, "wb") as f:
         f.write(binary)
+
 
     print(f"Ассемблировано команд: {len(program)}")
 

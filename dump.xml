@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<memory_dump>
+  <cell address="200">11</cell>
+  <cell address="201">22</cell>
+  <cell address="202">33</cell>
+  <cell address="203">0</cell>
+  <cell address="204">0</cell>
+  <cell address="205">0</cell>
+</memory_dump>
