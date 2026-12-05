@@ -1,0 +1,22 @@
+[
+  {"op": "load_const", "addr": 1, "value": 1}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 500}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 2}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 501}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 3}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 502}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 4}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 503}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 5}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 504}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 6}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 505}, {"op": "write_mem", "src": 3, "addr_reg": 4},
+  
+  {"op": "load_const", "addr": 1, "value": 7}, {"op": "load_const", "addr": 2, "value": 1}, {"op": "mul", "dst": 3, "a": 2, "b": 1},
+  {"op": "load_const", "addr": 4, "value": 506}, {"op": "write_mem", "src": 3, "addr_reg": 4}
+]
