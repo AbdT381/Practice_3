@@ -78,7 +78,7 @@ DECODE_OPCODES = {v: k for k, v in OPCODES.items()}
 def decode(raw_bytes: bytes) -> Instruction:
     """Декодирует байты обратно в Instruction."""
     word = int.from_bytes(raw_bytes, "little")
-    opcode = word & 0xFF  # Поле A (младшие 8 бит)
+    opcode = word & 0xFF  
     
     if opcode not in DECODE_OPCODES:
         raise ValueError(f"Неизвестный код операции: {opcode}")
